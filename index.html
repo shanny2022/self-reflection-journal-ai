@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Self-Reflection Journal Assistant</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Self-Reflection Journal Assistant</h1>
+    <p>Private, on-device AI that helps you reflect kindly and clearly.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <label for="entry">Your reflection</label>
+      <textarea id="entry" placeholder="Write about your day..."></textarea>
+
+      <div class="row">
+        <label for="tone">Desired tone</label>
+        <select id="tone">
+          <option value="compassionate">Compassionate</option>
+          <option value="encouraging">Encouraging</option>
+          <option value="professional">Professional</option>
+          <option value="concise">Concise</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label for="targetLang">Translate to</label>
+        <select id="targetLang">
+          <option value="">None</option>
+          <option value="es">Spanish</option>
+          <option value="fr">French</option>
+          <option value="de">German</option>
+          <option value="pt">Portuguese</option>
+        </select>
+      </div>
+
+      <div class="actions">
+        <button id="btnProcess">Rewrite kindly</button>
+        <button id="btnSummarize">Summarize week</button>
+        <button id="btnClear" class="secondary">Clear</button>
+      </div>
+
+      <p id="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel results">
+      <div>
+        <h2>Cleaned and kind version</h2>
+        <pre id="rewritten"></pre>
+      </div>
+      <div>
+        <h2>Follow-up question</h2>
+        <pre id="prompt"></pre>
+      </div>
+      <div>
+        <h2>Translated</h2>
+        <pre id="translated"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Runs locally using Chrome’s built-in AI. No data leaves your device.</small>
+  </footer>
+
+  <script src="./script.js" type="module"></script>
+</body>
+</html>
